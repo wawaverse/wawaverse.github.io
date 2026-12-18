@@ -50,4 +50,4 @@ Tutti i post condivisi su questo blog sono sotto licenza Creative Commons BY-NC-
 
 ## Info di contatto
 
-Sentitevi liberi di dire ciao tramite [Signal](https://signal.me/#eu/zk9lhRFyfhoIx3BfWX0VOylzT05TBjgHkA3jz4Qhm2JaLC2Lk-xKbbEWv-fDvdI_) o via [Email](mailto:dani@yaoi.foundation)!
+Sentitevi liberi di dire ciao tramite [Signal](https://signal.me/#eu/0BkscS4ASEgNjZM3b0-2Ukt0WSyXq7qD6vdao0j3wL6ilw66f5dKJZTYTtZZ9LZe) o via [Email](mailto:dani@yaoi.foundation)!
